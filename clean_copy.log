@@ -1,0 +1,5 @@
+brute-force residue-set check p<200, k=2..12: OK
+internal consistency of 66 shipped rows: OK
+independent Python recomputation X<=10^6, k=2..12: OK
+negative controls: OK
+ALL CHECKS PASSED
